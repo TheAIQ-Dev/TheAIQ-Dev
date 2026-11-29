@@ -11,8 +11,6 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 ### 🤝 Connect with Me
 
 <p align="left">
-<a href="https://github.com/TheAIQ-Dev" target="_blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="40"/>
 </a>
 <a href="https://linkedin.com/in/thealiimran" target="_blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="35" width="40"/>
@@ -22,7 +20,7 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 </a>
 </p>
 
-### 🛠️ Languages, Frameworks & Tools
+### 🛠️ Languages, Frameworks, and Tools
 
 <p align="left">
 <a href="https://www.python.org/" target="_blank">
@@ -42,7 +40,7 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 </a>
 </p>
 
-### 📊 GitHub Stats & Activity
+### 📊 GitHub Stats and Activity
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=TheAIQ-Dev&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
@@ -50,4 +48,4 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 
 ---
 
-⭐ *Building intelligent solutions, transforming data into insights, and turning ideas into reality.*
+⭐ *Building intelligent solutions, transforming data into insights, and turning ideas into reality!*
