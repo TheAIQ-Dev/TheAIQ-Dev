@@ -24,16 +24,58 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 
 <p align="left">
 <a href="https://www.python.org/" target="_blank">
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,html,java,androidstudio,sklearn" alt="Languages and Tools" height="40"/>
+<img src="https://skillicons.dev/icons?i=python" alt="Python" height="40"/>
+</a>
+<a href="https://www.mysql.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="40"/>
+</a>
+<a href="https://www.postgresql.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="40"/>
+</a>
+<a href="https://www.java.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=java" alt="Java" height="40"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+<img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" height="40"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+<img src="https://skillicons.dev/icons?i=html" alt="HTML5" height="40"/>
+</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+<img src="https://skillicons.dev/icons?i=css" alt="CSS" height="40"/>
+</a>
+<a href="https://www.microsoft.com/microsoft-365" target="_blank">
+<img src="https://img.icons8.com/color/48/microsoft-office-2019.png" alt="MS Office" height="40"/>
+</a>
+<a href="https://www.google.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=google" alt="Google" height="40"/>
+</a>
+<a href="https://powerbi.microsoft.com/" target="_blank">
+<img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" height="40"/>
+</a>
+<a href="https://www.tableau.com/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg" alt="Tableau" width="40" height="40"/>
+</a>
+<a href="https://www.cloudflare.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" height="40"/>
+</a>
+<a href="https://firebase.google.com/" target="_blank">
+<img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" height="40"/>
+</a>
+<a href="https://jupyter.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/>
+</a>
+<a href="https://developer.android.com/studio" target="_blank">
+<img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" height="40"/>
+</a>
+<a href="https://scikit-learn.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" height="40"/>
 </a>
 <a href="https://pandas.pydata.org/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
 </a>
 <a href="https://numpy.org/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-</a>
-<a href="https://jupyter.org/" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/>
 </a>
 <a href="https://matplotlib.org/" target="_blank">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
