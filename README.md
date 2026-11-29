@@ -1,28 +1,64 @@
 # 👋 Hi, I'm Ali Imran
 
-### A Founder, Data Scientist, Financial Strategist & Systems Developer
+### 🚀 Founder | Data Scientist | Financial Strategist | Systems Developer
 
-- 🔭 I'm currently working on **Web based programs**
-- 🌱 I'm currently learning **HTML5, Python and SQL**
-- 👯 I'm looking to collaborate on **projects for a good cause**
-- 💬 Ask me about **Windows programs, Web development and Android applications**
-- 📫 How to reach me **aliimranqadri@outlook.com**
-- ⚡ Fun fact **I love playing high end games and working out!**
+I'm passionate about building technology-driven solutions, analyzing data, developing financial strategies, and automating complex workflows.
 
-### Connect with me:
+- 🔭 Currently working on **Web-Based Applications & Software Solutions**
+- 🌱 Currently learning **HTML5, Python, SQL & Advanced Data Analytics**
+- 👯 Looking to collaborate on **Meaningful Projects & Technology for a Good Cause**
+- 💬 Ask me about **Windows Applications, Web Development, Android Apps & Data Science**
+- 📫 Reach me at **aliimranqadri@outlook.com**
+- ⚡ Fun fact: **I love playing high-end games and working out!**
+
+### 🤝 Connect with Me
+
 <p align="left">
-<a href="https://github.com/TheAIQ-Dev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="TheAIQ-Dev" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/aliimran-profile" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aliimran-profile" height="30" width="40" /></a>
+<a href="https://github.com/TheAIQ-Dev" target="_blank">
+<img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="40"/>
+</a>
+<a href="https://linkedin.com/in/aliimran-profile" target="_blank">
+<img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="35" width="40"/>
+</a>
+<a href="https://www.kaggle.com/aliimranqadri" target="_blank">
+<img align="center" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/kaggle.svg" alt="Kaggle" height="35" width="40"/>
+</a>
 </p>
 
-### Languages and Tools:
+### 🧠 Areas of Interest
+
+- 📊 **Data Science & Analytics** – Data exploration, statistical analysis, predictive modeling and machine learning.
+- 💹 **Financial Analytics & Strategy** – Financial modeling, quantitative analysis, business intelligence and data-driven decision-making.
+- 🤖 **Automation & AI** – Workflow automation, intelligent systems and Python-based solutions.
+- 📈 **Business Intelligence** – Data visualization, dashboards, reporting and actionable insights.
+- 💻 **Software Development** – Web applications, desktop software and Android development.
+
+### 🛠️ Languages, Frameworks & Tools
+
 <p align="left">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py,mysql,postgres,html,androidstudio,java,sklearn" alt="Skills" height="40"/></a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/></a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/></a>
-  <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/></a>
-  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/></a>
+<a href="https://www.python.org/" target="_blank">
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,html,java,androidstudio,sklearn" alt="Languages and Tools" height="40"/>
+</a>
+<a href="https://pandas.pydata.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
+</a>
+<a href="https://numpy.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
+</a>
+<a href="https://jupyter.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="40" height="40"/>
+</a>
+<a href="https://matplotlib.org/" target="_blank">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
+</a>
 </p>
 
-### GitHub Stats:
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=TheAIQ-Dev&label=Profile%20views&color=0e75b6&style=flat" alt="TheAIQ-Dev" /> </p>
+### 📊 GitHub Stats & Activity
+
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=TheAIQ-Dev&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
+
+---
+
+⭐ *Building intelligent solutions, transforming data into insights, and turning ideas into reality.*
