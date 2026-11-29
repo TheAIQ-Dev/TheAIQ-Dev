@@ -15,7 +15,7 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 <a href="https://github.com/TheAIQ-Dev" target="_blank">
 <img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="40"/>
 </a>
-<a href="https://linkedin.com/in/aliimran-profile" target="_blank">
+<a href="https://linkedin.com/in/thealiimran" target="_blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="35" width="40"/>
 </a>
 <a href="https://www.kaggle.com/aliimranqadri" target="_blank">
