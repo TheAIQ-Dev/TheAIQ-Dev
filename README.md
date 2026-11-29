@@ -2,13 +2,12 @@
 
 ### A Founder, Data Scientist, Financial Strategist & Systems Developer
 
-- 🔭 I'm currently working on **Windows and SAAS based programs**
+- 🔭 I'm currently working on **Web based programs**
 - 🌱 I'm currently learning **HTML5, Python and SQL**
 - 👯 I'm looking to collaborate on **projects for a good cause**
 - 💬 Ask me about **Windows programs, Web development and Android applications**
 - 📫 How to reach me **aliimranqadri@outlook.com**
 - ⚡ Fun fact **I love playing high end games and working out!**
-- 👨‍💻 All of my projects are available at **[https://www.fifthinsights.com](https://www.fifthinsights.com)**
 
 ### Connect with me:
 <p align="left">
