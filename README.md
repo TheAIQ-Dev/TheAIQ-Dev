@@ -2,11 +2,11 @@
 
 I'm passionate about building technology-driven solutions, analyzing data, developing financial strategies, and automating complex workflows.
 
-- 🔭 Currently working on **Web based applications and Software solutions**
-- 🌱 Currently learning **HTML5, Python, SQL, and Data analytics**
-- 👯 Looking to collaborate on **Meaningful projects and technology, for a good cause**
-- 💬 Ask me about **Windows applications, Web development, Android apps, and Data science**
-- ⚡ Fun fact: **I love playing high end games and working out!**
+🔭 Currently working on **Web based applications and Software solutions**
+🌱 Currently learning **HTML5, Python, SQL, and Data analytics**
+👯 Looking to collaborate on **Meaningful projects and technology, for a good cause**
+💬 Ask me about **Windows applications, Web development, Android apps, and Data science**
+⚡ Fun fact: **I love playing high end games and working out!**
 
 ### 🤝 Connect with Me
 
