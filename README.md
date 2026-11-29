@@ -48,13 +48,13 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 <img src="https://img.icons8.com/color/48/microsoft-office-2019.png" alt="MS Office" height="40"/>
 </a>
 <a href="https://www.google.com/" target="_blank">
-<img src="https://skillicons.dev/icons?i=google" alt="Google" height="40"/>
+<img src="https://cdn.simpleicons.org/google/4285F4" alt="Google" width="40" height="40"/>
 </a>
 <a href="https://powerbi.microsoft.com/" target="_blank">
 <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" height="40"/>
 </a>
 <a href="https://www.tableau.com/" target="_blank">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tableau/tableau-original.svg" alt="Tableau" width="40" height="40"/>
+<img src="https://cdn.simpleicons.org/tableau/E97627" alt="Tableau" width="40" height="40"/>
 </a>
 <a href="https://www.cloudflare.com/" target="_blank">
 <img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" height="40"/>
