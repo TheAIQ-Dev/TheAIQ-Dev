@@ -25,14 +25,6 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 </a>
 </p>
 
-### 🧠 Areas of Interest
-
-- 📊 **Data Science & Analytics** – Data exploration, statistical analysis, predictive modeling and machine learning.
-- 💹 **Financial Analytics & Strategy** – Financial modeling, quantitative analysis, business intelligence and data-driven decision-making.
-- 🤖 **Automation & AI** – Workflow automation, intelligent systems and Python-based solutions.
-- 📈 **Business Intelligence** – Data visualization, dashboards, reporting and actionable insights.
-- 💻 **Software Development** – Web applications, desktop software and Android development.
-
 ### 🛠️ Languages, Frameworks & Tools
 
 <p align="left">
