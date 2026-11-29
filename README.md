@@ -54,7 +54,7 @@ I'm passionate about building technology-driven solutions, analyzing data, devel
 <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" height="40"/>
 </a>
 <a href="https://www.tableau.com/" target="_blank">
-<img src="https://cdn.simpleicons.org/tableau/E97627" alt="Tableau" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tableau/default.svg" alt="Tableau" width="40" height="40"/>
 </a>
 <a href="https://www.cloudflare.com/" target="_blank">
 <img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" height="40"/>
