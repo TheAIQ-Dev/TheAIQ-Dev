@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Ali Imran
 
-### 🚀 Founder | Data Scientist | Financial Strategist | Systems Developer
-
 I'm passionate about building technology-driven solutions, analyzing data, developing financial strategies, and automating complex workflows.
 
 - 🔭 Currently working on **Web-Based Applications & Software Solutions**
